@@ -2,7 +2,7 @@
 
 **Панель администратора Flin RP для GTA San Andreas Multiplayer (SA-MP) и MoonLoader.**
 
-[Скачать Pulse-Admin.luac](https://raw.githubusercontent.com/sh1zune/Pulse-admin/main/Pulse-Admin.luac) · [Версия 9.1.16](version.json) · [Сообщить об ошибке](https://github.com/sh1zune/Pulse-admin/issues/new)
+[Скачать Pulse-Admin.luac](https://raw.githubusercontent.com/sh1zune/Pulse-admin/main/Pulse-Admin.luac) · [Версия 9.1.22](version.json) · [Сообщить об ошибке](https://github.com/sh1zune/Pulse-admin/issues/new)
 
 ## Установка
 
@@ -29,6 +29,11 @@
 | `/pfind <ник или ID>` | Найти онлайн-игрока в разделе «Дела» |
 | `/admsync` | Обновить общий список администрации |
 | `/pulseui` | Открыть настройки интерфейса |
+
+## Что изменилось в 9.1.22
+
+- Режим стримера скрывает ID игроков в чате, репортах и панелях Pulse.
+- Админ-лог скрывается в чате и диалогах. При включении режима уже показанные строки админ-лога убираются из буфера чата.
 
 ## Что изменилось в 9.1.16
 
