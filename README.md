@@ -2,7 +2,7 @@
 
 **Панель администратора Flin RP для GTA San Andreas Multiplayer (SA-MP) и MoonLoader.**
 
-[Скачать Pulse-Admin.luac](https://raw.githubusercontent.com/sh1zune/Pulse-admin/main/Pulse-Admin.luac) · [Версия 9.1.8](version.json) · [Сообщить об ошибке](https://github.com/sh1zune/Pulse-admin/issues/new)
+[Скачать Pulse-Admin.luac](https://raw.githubusercontent.com/sh1zune/Pulse-admin/main/Pulse-Admin.luac) · [Версия 9.1.15](version.json) · [Сообщить об ошибке](https://github.com/sh1zune/Pulse-admin/issues/new)
 
 ## Установка
 
@@ -29,6 +29,13 @@
 | `/pfind <ник или ID>` | Найти онлайн-игрока в разделе «Дела» |
 | `/admsync` | Обновить общий список администрации |
 | `/pulseui` | Открыть настройки интерфейса |
+
+## Что изменилось в 9.1.15
+
+- Список /helpers отображается отдельным блоком «Хелперы онлайн».
+- В разделе «Просьбы» можно включить автопринятие поддерживаемых форм из чатов администрации и хелперов.
+- Исправлено распознавание окон автовхода и отправка пароля в окно админки.
+- Разгон с зажатой клавишей SpeedHack сохраняет боковую скорость при повороте.
 
 ## Что изменилось в 9.1.8
 
